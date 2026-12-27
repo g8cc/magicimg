@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Background Remove Online — Free Transparent PNG</title>
+  <meta name="description" content="Remove image backgrounds online in seconds. Upload a JPG, PNG or WebP, compare the cutout, and download a free transparent PNG. No sign-up, no watermark.">
+  <meta name="theme-color" content="#11110F">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Image Background Remove Online — Free Transparent PNG">
+  <meta property="og:description" content="Remove image backgrounds online in seconds. Upload a JPG, PNG or WebP, compare the cutout, and download a free transparent PNG. No sign-up, no watermark.">
+  <meta property="og:image" content="/assets/demo-after.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2311110F'/%3E%3Cpath d='M32 6v52M6 32h52' stroke='%23D4FF3F' stroke-width='4'/%3E%3Crect x='20' y='20' width='24' height='24' fill='%2311110F' stroke='%23F3F0E8' stroke-width='4'/%3E%3C/svg+xml%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do I remove a background from an image?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Upload a JPG, PNG or WebP image, wait a few seconds for processing, compare the original with the result, and download the transparent PNG. No account or software installation is needed." }
+      },
+      {
+        "@type": "Question",
+        "name": "Is this background remover really free?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. No sign-up, subscription, paywall or watermark. Each upload is limited to 10 MB. If daily usage limits are added later, they will be stated on this page first." }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I need to create an account?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No. You can upload an image and download the result without registering or logging in." }
+      },
+      {
+        "@type": "Question",
+        "name": "What image formats are supported?",
+        "acceptedAnswer": { "@type": "Answer", "text": "JPG, PNG and WebP for upload. The download is a transparent PNG. Check the upload box for the current file size limit." }
+      },
+      {
+        "@type": "Question",
+        "name": "Will the downloaded PNG have a transparent background?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. The result is exported as a PNG with an alpha channel, so you can place the subject over any color or design." }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I compare the original and the result before downloading?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Drag the slider left and right to inspect the cutout against the original image before you download." }
+      },
+      {
+        "@type": "Question",
+        "name": "What happens to my image?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Your image is sent to our processing service to remove the background and returned to your browser. We do not keep a public gallery of uploaded images. Avoid uploading sensitive photos you are not comfortable sending to a third-party service." }
+      },
+      {
+        "@type": "Question",
+        "name": "What kinds of photos work best?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Clear subjects with good contrast against the background work best, such as product photos, portraits, logos and stickers. Fine hair, fur, transparent objects and subjects that blend into the background may need manual cleanup in an editor." }
+      },
+      {
+        "@type": "Question",
+        "name": "Does the transparent PNG have a watermark?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No. The PNG you download has no watermark, credit line or visible branding. The before-and-after preview shows the exact file you save." }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I remove backgrounds from multiple images at once?",
+        "acceptedAnswer": { "@type": "Answer", "text": "This first version handles one image at a time. Batch background removal is on our roadmap for a future release." }
+      },
+      {
+        "@type": "Question",
+        "name": "Does this background remover work on mobile?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. On a phone or tablet, tap Choose an image to select a JPG, PNG or WebP up to 10 MB, drag the comparison slider, and save the transparent PNG." }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I replace the background with a color or another photo?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Not in this version. The output is a transparent PNG that you can place over any color, photo or layout in your own design tool. Background replacement and editing features are planned for later." }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Atmosphere layers: technical grid + film grain -->
+  <div class="atmosphere" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="CleanCut, back to top">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-word">CLEANCUT</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#how-it-works">How it works</a>
+        <a href="#faq">FAQ</a>
+        <span class="nav-stamp"><span class="pulse-dot" aria-hidden="true"></span>NO SIGN-UP</span>
+      </nav>
+    </div>
+    <div class="scroll-rail" aria-hidden="true"><span id="scroll-bar"></span></div>
+  </header>
+
+  <main id="main">
+    <!-- 1. Hero + upload: asymmetric split, cut line across the fold -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-intro">
+        <p class="eyebrow enter" style="--d:0ms"><span class="eyebrow-bar" aria-hidden="true"></span><span>IMAGE BACKGROUND REMOVE · FREE · NO SIGN-UP</span></p>
+        <h1 id="hero-title" class="hero-title">
+          <span class="title-line enter" style="--d:70ms">IMAGE BACKGROUND</span>
+          <span class="title-line title-line--accent enter" style="--d:140ms">REMOVE<span class="title-dot">.</span></span>
+          <span class="title-line title-line--stroke enter" style="--d:210ms">KEEP THE SUBJECT</span>
+        </h1>
+        <p class="hero-lead enter" style="--d:280ms">Upload a photo, compare the cutout against your original, and download a transparent PNG. One job, zero editor clutter.</p>
+      </div>
+
+      <div class="wrap hero-grid">
+        <div class="hero-main enter" style="--d:350ms">
+          <div class="tool-card">
+            <div class="tool-head">
+              <span class="tool-head-code">CUTTING DESK / 01</span>
+              <span class="tool-head-spec">JPG · PNG · WEBP</span>
+            </div>
+
+            <div id="upload-state">
+              <div id="dropzone" class="dropzone" role="button" tabindex="0" aria-label="Choose an image or drop a file here">
+                <span class="corner corner--tl" aria-hidden="true"></span>
+                <span class="corner corner--tr" aria-hidden="true"></span>
+                <span class="corner corner--bl" aria-hidden="true"></span>
+                <span class="corner corner--br" aria-hidden="true"></span>
+                <div class="drop-inner">
+                  <svg class="upload-icon" viewBox="0 0 64 64" width="52" height="52" aria-hidden="true">
+                    <path d="M32 4v56M4 32h56" stroke="currentColor" stroke-width="1.5" opacity=".5"/>
+                    <rect x="17" y="17" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2"/>
+                    <path d="M17 38l9-9 7 7 6-6 8 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/>
+                    <rect x="24" y="22" width="4" height="4" fill="currentColor"/>
+                  </svg>
+                  <p class="drop-code">[ DROP FILE TO CUT ]</p>
+                  <p class="drop-title">Drop your image here</p>
+                  <p class="drop-sub">or click to browse from your device</p>
+                  <span class="btn btn-primary">Choose an image <span aria-hidden="true">↗</span></span>
+                  <p class="drop-meta">JPG, PNG or WebP · up to 10 MB</p>
+                </div>
+              </div>
+              <input id="file-input" type="file" accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp" hidden>
+              <p class="privacy-note">Your image is sent to our processing service to remove the background and returned to your browser. No account, no public gallery.</p>
+            </div>
+
+            <div id="status-state" class="status-state" hidden aria-live="polite">
+              <div class="scanner" aria-hidden="true"><span></span></div>
+              <p class="status-code">PROCESSING / PLEASE WAIT</p>
+              <p id="status-text" class="status-text">Uploading...</p>
+              <p class="status-sub">This usually takes a few seconds.</p>
+            </div>
+
+            <div id="result-state" class="result-state" hidden aria-live="polite">
+              <div class="result-head">
+                <p class="result-label">ORIGINAL <span class="arrow" aria-hidden="true">→</span> BACKGROUND REMOVED</p>
+                <p id="result-meta" class="result-meta"></p>
+              </div>
+              <div id="result-compare" class="compare" style="--pos:50%">
+                <div class="compare-checker"></div>
+                <img id="result-img" class="compare-result" alt="Image with background removed, transparent PNG">
+                <div id="result-clip" class="compare-original-clip">
+                  <img id="original-preview" class="compare-original" alt="Original uploaded image">
+                </div>
+                <div id="result-handle" class="compare-handle" role="slider" tabindex="0"
+                  aria-label="Compare original and result" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+                  <span class="handle-line" aria-hidden="true"></span>
+                  <span class="handle-knob" aria-hidden="true">↔</span>
+                </div>
+                <span class="compare-tag compare-tag--left" aria-hidden="true">BEFORE</span>
+                <span class="compare-tag compare-tag--right" aria-hidden="true">AFTER</span>
+              </div>
+              <div class="result-actions">
+                <a id="download-btn" class="btn btn-primary" download>Download transparent PNG <span aria-hidden="true">↓</span></a>
+                <button id="reset-btn" class="btn btn-ghost" type="button">Try another image</button>
+              </div>
+            </div>
+
+            <p id="error-msg" class="error-msg" role="alert" hidden></p>
+          </div>
+        </div>
+
+        <aside class="hero-aside enter" style="--d:420ms" aria-label="Real cutout preview">
+          <div class="spec-panel">
+            <div class="spec-top">
+              <span>REAL OUTPUT / 01</span>
+              <span>ALPHA CHANNEL</span>
+            </div>
+            <div class="stack-frame">
+              <img class="stack-before" src="/assets/demo-before.jpg" alt="Original portrait before background removal" width="1200" height="817">
+              <div class="stack-after-wrap">
+                <span class="stack-badge">CUT ✓</span>
+                <img class="stack-after" src="/assets/demo-after.png" alt="Portrait with the background removed" width="1200" height="817">
+              </div>
+            </div>
+            <dl class="spec-list">
+              <div><dt>INPUT</dt><dd>JPG / PNG / WEBP</dd></div>
+              <div><dt>LIMIT</dt><dd>10 MB PER IMAGE</dd></div>
+              <div><dt>OUTPUT</dt><dd>TRANSPARENT PNG</dd></div>
+              <div><dt>ACCOUNT</dt><dd>NONE REQUIRED</dd></div>
+            </dl>
+          </div>
+          <p class="aside-caption">01 — SUBJECT ISOLATED. BACKGROUND GONE.</p>
+        </aside>
+      </div>
+      <div class="cut-line" aria-hidden="true"><span class="cut-line-label">✂ CUT LINE</span></div>
+    </section>
+
+    <!-- 2. Value strip: ruled columns, no cards -->
+    <section class="strip-wrap" aria-label="Key benefits">
+      <div class="wrap strip">
+        <div class="strip-item reveal"><span class="strip-num">01</span><div><h2>No account needed</h2><p>Upload and download without signing up or installing software.</p></div></div>
+        <div class="strip-item reveal"><span class="strip-num">02</span><div><h2>See it before you save it</h2><p>Drag the slider to inspect the cutout against your original photo.</p></div></div>
+        <div class="strip-item reveal"><span class="strip-num">03</span><div><h2>Transparent PNG out</h2><p>Get an alpha-channel PNG ready for shops, slides and designs.</p></div></div>
+      </div>
+    </section>
+
+    <!-- 3. Before / After examples -->
+    <section class="section wrap" aria-labelledby="example-title">
+      <div class="sec-head reveal">
+        <span class="sec-kicker">02 / PROOF</span>
+        <h2 id="example-title">SEE THE CUT.</h2>
+        <p>Drag each slider to compare the original photo with its transparent cutout.</p>
+      </div>
+
+      <div class="example-grid">
+        <figure class="example-card example-card--wide reveal">
+          <div class="example-bar"><span>PORTRAIT / 01</span><span>DRAG ↔</span></div>
+          <div class="compare compare-demo" style="--pos:50%" data-compare>
+            <div class="compare-checker"></div>
+            <img class="compare-result" src="/assets/demo-after.png" alt="Portrait with the background removed">
+            <div class="compare-original-clip">
+              <img class="compare-original" src="/assets/demo-before.jpg" alt="Original portrait photo">
+            </div>
+            <div class="compare-handle" role="slider" tabindex="0" aria-label="Compare portrait before and after"
+              aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+              <span class="handle-line" aria-hidden="true"></span>
+              <span class="handle-knob" aria-hidden="true">↔</span>
+            </div>
+            <span class="compare-tag compare-tag--left" aria-hidden="true">BEFORE</span>
+            <span class="compare-tag compare-tag--right" aria-hidden="true">AFTER</span>
+          </div>
+          <figcaption>Portrait · <span class="tag">Profile picture</span></figcaption>
+        </figure>
+
+        <figure class="example-card example-card--offset reveal">
+          <div class="example-bar"><span>PRODUCT / 02</span><span>DRAG ↔</span></div>
+          <div class="compare compare-demo" style="--pos:50%" data-compare>
+            <div class="compare-checker"></div>
+            <img class="compare-result" src="/assets/product-after.png" alt="Product photo with the background removed">
+            <div class="compare-original-clip">
+              <img class="compare-original" src="/assets/product-before.webp" alt="Original product photo">
+            </div>
+            <div class="compare-handle" role="slider" tabindex="0" aria-label="Compare product photo before and after"
+              aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+              <span class="handle-line" aria-hidden="true"></span>
+              <span class="handle-knob" aria-hidden="true">↔</span>
+            </div>
+            <span class="compare-tag compare-tag--left" aria-hidden="true">BEFORE</span>
+            <span class="compare-tag compare-tag--right" aria-hidden="true">AFTER</span>
+          </div>
+          <figcaption>Product photo · <span class="tag">Shop listing</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 4. How it works -->
+    <section class="section section-alt" id="how-it-works" aria-labelledby="how-title">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="sec-kicker">03 / PROCESS</span>
+          <h2 id="how-title">THREE MOVES.</h2>
+        </div>
+        <ol class="steps">
+          <li class="reveal"><span class="step-num">01</span><h3>Upload your image</h3><p>Choose or drop a JPG, PNG or WebP file up to 10 MB.</p></li>
+          <li class="reveal"><span class="step-num">02</span><h3>We remove the background</h3><p>The subject is separated from the background automatically in a few seconds.</p></li>
+          <li class="reveal"><span class="step-num">03</span><h3>Compare and download</h3><p>Check the edges with the before-and-after slider, then save a transparent PNG.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 5. Use cases -->
+    <section class="section wrap" aria-labelledby="cases-title">
+      <div class="sec-head reveal">
+        <span class="sec-kicker">04 / USE CASES</span>
+        <h2 id="cases-title">WHERE IT LANDS.</h2>
+      </div>
+      <div class="cases-grid">
+        <article class="case-card case-card--checker reveal"><span class="case-code">CASE 01</span><h3>Product photos</h3><p>Clean up shop listings and marketplace images with a transparent background.</p></article>
+        <article class="case-card case-card--rule reveal"><span class="case-code">CASE 02</span><h3>Profile pictures</h3><p>Cut out a portrait for social avatars, slides or a resume headshot.</p></article>
+        <article class="case-card case-card--dots reveal"><span class="case-code">CASE 03</span><h3>Logos &amp; stickers</h3><p>Remove a solid backdrop so a mark or graphic can sit on any design.</p></article>
+      </div>
+    </section>
+
+    <!-- 6. FAQ -->
+    <section class="section section-alt" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq-layout">
+        <div class="sec-head faq-side reveal">
+          <span class="sec-kicker">05 / FAQ</span>
+          <h2 id="faq-title">COMMON<br>QUESTIONS<span class="title-dot">.</span></h2>
+          <p>Everything about formats, privacy and the output file.</p>
+        </div>
+        <div class="faq-list reveal">
+          <details><summary>How do I remove a background from an image?</summary><p>Upload a JPG, PNG or WebP image, wait a few seconds for processing, compare the original with the result, and download the transparent PNG. No account or software installation is needed.</p></details>
+          <details><summary>Is this background remover really free?</summary><p>Yes. No sign-up, subscription, paywall or watermark. Each upload is limited to 10 MB. If daily usage limits are added later, they will be stated on this page first.</p></details>
+          <details><summary>Do I need to create an account?</summary><p>No. You can upload an image and download the result without registering or logging in.</p></details>
+          <details><summary>What image formats are supported?</summary><p>JPG, PNG and WebP for upload. The download is a transparent PNG. Check the upload box for the current file size limit.</p></details>
+          <details><summary>Will the downloaded PNG have a transparent background?</summary><p>Yes. The result is exported as a PNG with an alpha channel, so you can place the subject over any color or design.</p></details>
+          <details><summary>Can I compare the original and the result before downloading?</summary><p>Yes. Drag the slider left and right to inspect the cutout against the original image before you download.</p></details>
+          <details><summary>What happens to my image?</summary><p>Your image is sent to our processing service to remove the background and returned to your browser. We do not keep a public gallery of uploaded images. Avoid uploading sensitive photos you are not comfortable sending to a third-party service.</p></details>
+          <details><summary>What kinds of photos work best?</summary><p>Clear subjects with good contrast against the background work best, such as product photos, portraits, logos and stickers. Fine hair, fur, transparent objects and subjects that blend into the background may need manual cleanup in an editor.</p></details>
+          <details><summary>Does the transparent PNG have a watermark?</summary><p>No. The PNG you download has no watermark, credit line or visible branding. The before-and-after preview shows the exact file you save.</p></details>
+          <details><summary>Can I remove backgrounds from multiple images at once?</summary><p>This first version handles one image at a time. Batch background removal is on our roadmap for a future release.</p></details>
+          <details><summary>Does this background remover work on mobile?</summary><p>Yes. On a phone or tablet, tap Choose an image to select a JPG, PNG or WebP up to 10 MB, drag the comparison slider, and save the transparent PNG.</p></details>
+          <details><summary>Can I replace the background with a color or another photo?</summary><p>Not in this version. The output is a transparent PNG that you can place over any color, photo or layout in your own design tool. Background replacement and editing features are planned for later.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-top">
+      <p class="footer-brand">CLEANCUT <span class="title-dot">.</span></p>
+      <div class="footer-links">
+        <a href="/about.html">About</a>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="/terms.html">Terms of Service</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#faq">FAQ</a>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>Image background remove · Free transparent PNG out</p>
+      <p><a href="mailto:service@magicimg.xyz">service@magicimg.xyz</a> · NO SIGN-UP · NO WATERMARK</p>
+    </div>
+    <div class="footer-ghost" aria-hidden="true">CLEANCUT</div>
+  </footer>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>

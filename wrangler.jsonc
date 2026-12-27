@@ -1,0 +1,17 @@
+{
+  "name": "image-background-remover",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-27",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "routes": [
+    { "pattern": "magicimg.xyz", "custom_domain": true },
+    { "pattern": "www.magicimg.xyz", "custom_domain": true }
+  ],
+  "secrets": {
+    "required": ["IMAGE_BACKGROUND_REMOVER_API_KEY"]
+  }
+}
